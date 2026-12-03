@@ -3,8 +3,8 @@
 **/.turbo
 **/coverage
 .git
-.cursor
 .agents
+.claude
 .worktrees
 apps/mobile
 docs
